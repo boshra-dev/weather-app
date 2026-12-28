@@ -91,6 +91,7 @@ To practice and improve:
 
 ## 🎥 Demo
 Live Demo: https://boshra-weather-app.netlify.app/
+
 Video Demo:
 <div align="center">
   <h3>🎬 Interactive Demo</h3>
