@@ -90,6 +90,8 @@ To practice and improve:
 ---
 
 ## 🎥 Demo
+Live Demo: https://boshra-weather-app.netlify.app/
+Video Demo:
 <div align="center">
   <h3>🎬 Interactive Demo</h3>
   <video src="https://github.com/user-attachments/assets/5d1c0510-a9f4-46b3-8331-a69a93847d2f" width="100%" controls autoplay muted loop>
